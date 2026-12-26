@@ -8,7 +8,7 @@
 
 ### Languages and tools I’m learning
 
-<img src="./assets/languages.svg" alt="Python, Java, C, HTML and CSS" title="Python, Java, C, HTML and CSS" width="244" height="40"> &nbsp; <img src="./assets/tools.svg" alt="SQL, Git, GitHub, Docker and AWS" title="SQL, Git, GitHub, Docker and AWS" width="244" height="40">
+<img src="./assets/languages.svg" alt="Python, Java, C, HTML and CSS" title="Python, Java, C, HTML and CSS" width="244" height="40"> &nbsp; <img src="./assets/data-science.svg" alt="SQL, Jupyter, NumPy, pandas and scikit-learn" title="SQL, Jupyter, NumPy, pandas and scikit-learn" width="244" height="40"> &nbsp; <img src="./assets/developer-tools.svg" alt="Git, GitHub, Linux, Docker and AWS" title="Git, GitHub, Linux, Docker and AWS" width="244" height="40">
 
 <details>
 <summary><strong>Projects &amp; experience</strong></summary>
