@@ -1,4 +1,4 @@
-<h2 align="center">Hi, I’m Neelam Raghu Babu 👋</h2>
+<h2 align="center">Hi,Raghu👋</h2>
 
 <p align="center"><strong>Aspiring AI Engineer</strong> &nbsp;·&nbsp; B.Tech in AI &amp; Data Science, 2027</p>
 
