@@ -6,9 +6,9 @@
 
 <a href="https://linkedin.com/in/raghu-babu-654b96324"><img src="./assets/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="32" height="32"></a> &nbsp; <a href="mailto:raghubabu3113@gmail.com"><img src="./assets/email.svg" alt="Email" title="Email" width="32" height="32"></a>
 
-### Languages and tools I’m learning
+### Languages and tools
 
-<img src="./assets/languages-and-git.svg" alt="Python, Java, C, HTML, CSS, SQL, Git and GitHub" title="Python, Java, C, HTML, CSS, SQL, Git and GitHub" width="397"> <img src="./assets/ml-and-cloud.svg" alt="Jupyter, NumPy, pandas, scikit-learn, Linux, Docker and AWS" title="Jupyter, NumPy, pandas, scikit-learn, Linux, Docker and AWS" width="397">
+<img src="./assets/languages-and-git.svg" alt="Python, Java, C, HTML, CSS, SQL, MongoDB, Git and GitHub" title="Python, Java, C, HTML, CSS, SQL, MongoDB, Git and GitHub" width="397"> <img src="./assets/ml-and-cloud.svg" alt="R, Jupyter, NumPy, pandas, scikit-learn, Linux, Docker and AWS" title="R, Jupyter, NumPy, pandas, scikit-learn, Linux, Docker and AWS" width="397">
 
 <details>
 <summary><strong>Projects &amp; experience</strong></summary>
