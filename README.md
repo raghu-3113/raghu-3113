@@ -1,19 +1,19 @@
-<h2 align="center">Hi,Raghu👋</h2>
+<h2 align="center">Hi, I’m Raghu 👋</h2>
 
-<p align="center"><strong>Aspiring AI Engineer</strong> &nbsp;·&nbsp; B.Tech in AI &amp; Data Science, 2027</p>
+<p align="center">I’m a B.Tech student exploring machine learning and generative AI.</p>
 
 ### Connect with me
 
 <a href="https://linkedin.com/in/raghu-babu-654b96324"><img src="./assets/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="32" height="32"></a> &nbsp; <a href="mailto:raghubabu3113@gmail.com"><img src="./assets/email.svg" alt="Email" title="Email" width="32" height="32"></a>
 
-### Languages and tools
+### Languages and tools I’m learning
 
-<img src="./assets/python.svg" alt="Python" title="Python" width="40" height="40"> &nbsp; <img src="./assets/git.svg" alt="Git" title="Git" width="40" height="40"> &nbsp; <img src="./assets/github.svg" alt="GitHub" title="GitHub" width="40" height="40"> &nbsp; <img src="./assets/aws.svg" alt="AWS" title="AWS" width="40" height="40">
+<img src="./assets/languages.svg" alt="Python, Java, C, HTML and CSS" title="Python, Java, C, HTML and CSS" width="244" height="40"> &nbsp; <img src="./assets/tools.svg" alt="SQL, Git, GitHub, Docker and AWS" title="SQL, Git, GitHub, Docker and AWS" width="244" height="40">
 
 <details>
 <summary><strong>Projects &amp; experience</strong></summary>
 
-I study at Sai Spurthi Institute of Technology. I’m interested in machine learning, generative AI and building AI agents in the cloud.
+I study AI and Data Science at Sai Spurthi Institute of Technology and graduate in 2027. I’d like to work as an AI engineer.
 
 - **[Financial Research Agent](https://github.com/raghu-3113/autonomous-financial-research-agent)** finds quotes in company filings and checks them against the original text. [Demo](https://filingdesk.streamlit.app/)
 - **[TrendHaus](https://github.com/raghu-3113/Trend-Aware-House-Price-Prediction)** estimates Paris apartment prices and shows how often actual sales fall within the predicted range. [Demo](https://trendhaus.streamlit.app/)
