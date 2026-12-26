@@ -8,7 +8,7 @@
 
 ### Languages and tools I’m learning
 
-<img src="./assets/languages.svg" alt="Python, Java, C, HTML and CSS" title="Python, Java, C, HTML and CSS" width="244" height="40"> &nbsp; <img src="./assets/data-science.svg" alt="SQL, Jupyter, NumPy, pandas and scikit-learn" title="SQL, Jupyter, NumPy, pandas and scikit-learn" width="244" height="40"> &nbsp; <img src="./assets/developer-tools.svg" alt="Git, GitHub, Linux, Docker and AWS" title="Git, GitHub, Linux, Docker and AWS" width="244" height="40">
+<img src="./assets/languages-and-git.svg" alt="Python, Java, C, HTML, CSS, SQL, Git and GitHub" title="Python, Java, C, HTML, CSS, SQL, Git and GitHub" width="397"> <img src="./assets/ml-and-cloud.svg" alt="Jupyter, NumPy, pandas, scikit-learn, Linux, Docker and AWS" title="Jupyter, NumPy, pandas, scikit-learn, Linux, Docker and AWS" width="397">
 
 <details>
 <summary><strong>Projects &amp; experience</strong></summary>
@@ -20,6 +20,8 @@ I study AI and Data Science at Sai Spurthi Institute of Technology and graduate 
 - **[Friday Voice Assistant](https://github.com/raghu-3113/friday-ai-voice-assistant)** lets you edit a spoken question and ask follow-ups. [Example](https://github.com/raghu-3113/friday-ai-voice-assistant/blob/main/docs/images/conversation.png)
 - **[DepositDesk](https://github.com/raghu-3113/term-deposit-prediction)** estimates the chance of a term deposit sign-up before a bank call. [Demo](https://raghu-3113.github.io/term-deposit-prediction/)
 
-I’ve interned in AI at Unified Mentor and data analytics at Skillfied Mentor. I’m an AWS Student Builder Group Leader, Microsoft Student Ambassador and GirlScript Summer of Code contributor.
+I joined **Infosys Springboard Internship 7.0** as an AI intern.
+
+I’m an AWS Student Builder Group Leader, Microsoft Student Ambassador and GirlScript Summer of Code contributor.
 
 </details>
