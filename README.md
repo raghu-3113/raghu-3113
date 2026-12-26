@@ -20,7 +20,7 @@ I study AI and Data Science at Sai Spurthi Institute of Technology and graduate 
 - **[Friday Voice Assistant](https://github.com/raghu-3113/friday-ai-voice-assistant)** lets you edit a spoken question and ask follow-ups. [Example](https://github.com/raghu-3113/friday-ai-voice-assistant/blob/main/docs/images/conversation.png)
 - **[DepositDesk](https://github.com/raghu-3113/term-deposit-prediction)** estimates the chance of a term deposit sign-up before a bank call. [Demo](https://raghu-3113.github.io/term-deposit-prediction/)
 
-I joined **Infosys Springboard Internship 7.0** as an AI intern.
+I completed the **Infosys Springboard Virtual Internship 7.0** as an AI intern.
 
 I’m an AWS Student Builder Group Leader, Microsoft Student Ambassador and GirlScript Summer of Code contributor.
 
