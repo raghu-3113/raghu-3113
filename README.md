@@ -1,40 +1,25 @@
-## <img src="./assets/mark.svg" width="28" height="28" align="absmiddle" alt=""> Neelam Raghu Babu
+<h2 align="center">Hi, I’m Neelam Raghu Babu 👋</h2>
 
-**Aspiring AI engineer** &nbsp;·&nbsp; B.Tech in AI & Data Science, 2027\
-Sai Spurthi Institute of Technology
+<p align="center"><strong>Aspiring AI Engineer</strong> &nbsp;·&nbsp; B.Tech in AI &amp; Data Science, 2027</p>
 
-I build AI agents and prediction tools in Python. I enjoy designing for the follow-up questions people ask, like “Where did that answer come from?” and “How far off could this estimate be?”
+### Connect with me
 
-### Tech stack
+<a href="https://linkedin.com/in/raghu-babu-654b96324"><img src="./assets/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="32" height="32"></a> &nbsp; <a href="mailto:raghubabu3113@gmail.com"><img src="./assets/email.svg" alt="Email" title="Email" width="32" height="32"></a>
 
-<img src="./assets/code.svg" width="18" height="18" align="absmiddle" alt=""> &nbsp;**Languages** &nbsp; Python&nbsp;· SQL&nbsp;· JavaScript\
-<img src="./assets/data.svg" width="18" height="18" align="absmiddle" alt=""> &nbsp;**ML & data science** &nbsp; pandas&nbsp;· NumPy&nbsp;· scikit-learn&nbsp;· XGBoost&nbsp;· SHAP\
-<img src="./assets/agents.svg" width="18" height="18" align="absmiddle" alt=""> &nbsp;**Generative AI & agents** &nbsp; LangGraph&nbsp;· Groq&nbsp;· OpenRouter\
-<img src="./assets/database.svg" width="18" height="18" align="absmiddle" alt=""> &nbsp;**Backend & databases** &nbsp; Django&nbsp;· Streamlit&nbsp;· MySQL&nbsp;· SQLite\
-<img src="./assets/cloud.svg" width="18" height="18" align="absmiddle" alt=""> &nbsp;**Cloud & tools** &nbsp; AWS&nbsp;· Git&nbsp;· GitHub&nbsp;Actions&nbsp;· Playwright
+### Languages and tools
 
-### Featured projects
+<img src="./assets/python.svg" alt="Python" title="Python" width="40" height="40"> &nbsp; <img src="./assets/git.svg" alt="Git" title="Git" width="40" height="40"> &nbsp; <img src="./assets/github.svg" alt="GitHub" title="GitHub" width="40" height="40"> &nbsp; <img src="./assets/aws.svg" alt="AWS" title="AWS" width="40" height="40">
 
-**[Financial Research Agent](https://github.com/raghu-3113/autonomous-financial-research-agent)** &nbsp; <sub>LangGraph&nbsp;·&nbsp;Streamlit</sub>\
-Search annual filings from Apple, NVIDIA and Tesla. The agent checks each quote against its source before exporting a cited report. [Try&nbsp;the&nbsp;agent](https://filingdesk.streamlit.app/)
+<details>
+<summary><strong>Projects &amp; experience</strong></summary>
 
-**[TrendHaus](https://github.com/raghu-3113/Trend-Aware-House-Price-Prediction)** &nbsp; <sub>pandas&nbsp;·&nbsp;NumPy</sub>\
-Estimate Paris apartment prices by district and size. The model’s 90% prediction intervals covered **89.6%** of 8,478 held-out sales in 2025. [Explore&nbsp;sales](https://trendhaus.streamlit.app/)
+I study at Sai Spurthi Institute of Technology. I’m interested in machine learning, generative AI and building AI agents in the cloud.
 
-**[Friday Voice Assistant](https://github.com/raghu-3113/friday-ai-voice-assistant)** &nbsp; <sub>Groq&nbsp;·&nbsp;Deepgram</sub>\
-Dictate a question, edit the transcript and hear the reply. Friday keeps the last eight successful exchanges in memory for follow-ups. [View&nbsp;a&nbsp;conversation](https://github.com/raghu-3113/friday-ai-voice-assistant/blob/main/docs/images/conversation.png)
+- **[Financial Research Agent](https://github.com/raghu-3113/autonomous-financial-research-agent)** finds quotes in company filings and checks them against the original text. [Demo](https://filingdesk.streamlit.app/)
+- **[TrendHaus](https://github.com/raghu-3113/Trend-Aware-House-Price-Prediction)** estimates Paris apartment prices and shows how often actual sales fall within the predicted range. [Demo](https://trendhaus.streamlit.app/)
+- **[Friday Voice Assistant](https://github.com/raghu-3113/friday-ai-voice-assistant)** lets you edit a spoken question and ask follow-ups. [Example](https://github.com/raghu-3113/friday-ai-voice-assistant/blob/main/docs/images/conversation.png)
+- **[DepositDesk](https://github.com/raghu-3113/term-deposit-prediction)** estimates the chance of a term deposit sign-up before a bank call. [Demo](https://raghu-3113.github.io/term-deposit-prediction/)
 
-**[DepositDesk](https://github.com/raghu-3113/term-deposit-prediction)** &nbsp; <sub>scikit-learn&nbsp;·&nbsp;JavaScript</sub>\
-Predict term deposit sign-ups before a bank call. The model runs in your browser. Tests compare its scores with scikit-learn on over **41,000 records**. [Compare&nbsp;scenarios](https://raghu-3113.github.io/term-deposit-prediction/)
+I’ve interned in AI at Unified Mentor and data analytics at Skillfied Mentor. I’m an AWS Student Builder Group Leader, Microsoft Student Ambassador and GirlScript Summer of Code contributor.
 
-### Experience & community
-
-As an AI intern at **Unified Mentor**, I built models for bank customer churn and employee attrition. My data analytics internship at **Skillfied Mentor** focused on banking and healthcare.
-
-I lead an **AWS Student Builder Group**, serve as a **Microsoft Student Ambassador** and contribute to open source through **GirlScript Summer of Code**.
-
-### Current focus
-
-I’m exploring how agents handle missing evidence and how to deploy and monitor ML models on AWS.
-
-**Connect with me** &nbsp; [LinkedIn](https://linkedin.com/in/raghu-babu-654b96324) &nbsp;·&nbsp; [Email](mailto:raghubabu3113@gmail.com)
+</details>
