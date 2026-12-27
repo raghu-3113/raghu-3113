@@ -8,7 +8,25 @@
 
 ### Languages and tools
 
-<img src="./assets/languages-and-git.svg" alt="Python, Java, C, HTML, CSS, SQL, MongoDB, Git and GitHub" title="Python, Java, C, HTML, CSS, SQL, MongoDB, Git and GitHub" width="397"> <img src="./assets/ml-and-cloud.svg" alt="R, Jupyter, NumPy, pandas, scikit-learn, Linux, Docker and AWS" title="R, Jupyter, NumPy, pandas, scikit-learn, Linux, Docker and AWS" width="397">
+<p>
+  <a href="https://www.python.org/"><img src="./assets/python.svg" alt="Python" title="Python" width="37" height="37"></a>&nbsp;
+  <a href="https://www.java.com/"><img src="./assets/java.svg" alt="Java" title="Java" width="37" height="37"></a>&nbsp;
+  <a href="https://www.open-std.org/jtc1/sc22/wg14/"><img src="./assets/c.svg" alt="C" title="C" width="37" height="37"></a>&nbsp;
+  <a href="https://www.w3.org/html/"><img src="./assets/html.svg" alt="HTML" title="HTML" width="37" height="37"></a>&nbsp;
+  <a href="https://www.w3.org/Style/CSS/"><img src="./assets/css.svg" alt="CSS" title="CSS" width="37" height="37"></a>&nbsp;
+  <a href="https://www.iso.org/standard/76583.html"><img src="./assets/sql.svg" alt="SQL" title="SQL" width="37" height="37"></a>&nbsp;
+  <a href="https://www.mongodb.com/"><img src="./assets/mongodb.svg" alt="MongoDB" title="MongoDB" width="37" height="37"></a>&nbsp;
+  <a href="https://git-scm.com/"><img src="./assets/git.svg" alt="Git" title="Git" width="37" height="37"></a>&nbsp;
+  <a href="https://github.com/"><img src="./assets/github.svg" alt="GitHub" title="GitHub" width="37" height="37"></a>&nbsp;
+  <a href="https://www.r-project.org/"><img src="./assets/r.svg" alt="R" title="R" width="37" height="37"></a>&nbsp;
+  <a href="https://jupyter.org/"><img src="./assets/jupyter.svg" alt="Jupyter" title="Jupyter" width="37" height="37"></a>&nbsp;
+  <a href="https://numpy.org/"><img src="./assets/numpy.svg" alt="NumPy" title="NumPy" width="37" height="37"></a>&nbsp;
+  <a href="https://pandas.pydata.org/"><img src="./assets/pandas.svg" alt="pandas" title="pandas" width="37" height="37"></a>&nbsp;
+  <a href="https://scikit-learn.org/stable/"><img src="./assets/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="37" height="37"></a>&nbsp;
+  <a href="https://www.kernel.org/"><img src="./assets/linux.svg" alt="Linux" title="Linux" width="37" height="37"></a>&nbsp;
+  <a href="https://www.docker.com/"><img src="./assets/docker.svg" alt="Docker" title="Docker" width="37" height="37"></a>&nbsp;
+  <a href="https://aws.amazon.com/"><img src="./assets/aws.svg" alt="AWS" title="AWS" width="37" height="37"></a>
+</p>
 
 <details>
 <summary><strong>Projects &amp; experience</strong></summary>
